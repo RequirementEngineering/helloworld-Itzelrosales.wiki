@@ -18,3 +18,7 @@ In short, the affected cars could not detect whether an adult was sat in the car
 ___STARBUCK'S SOFTWARE BUG___
 Back in April 2015, Starbucks witnessed a register malfunction which according to Starbucks, was caused by an 'internal failure' during its routine refresh. This resulted in 60 percent of stores in the US and Canada being forced to close. The affected stores were unable to process payment transactions and at one point many stores were giving the coffee away for free.
 
+**LINKS USED**
+
+https://www.objectstyle.com/agile/software-projects-failure-statistics-and-reasons
+https://www.computerworlduk.com/galleries/infrastructure/top-software-failures-recent-history-3599618/
